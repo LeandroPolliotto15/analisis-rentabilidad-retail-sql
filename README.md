@@ -1,0 +1,1 @@
+# analisis-rentabilidad-retail-sql
