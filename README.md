@@ -6,6 +6,8 @@ Análisis exploratorio y de negocio sobre el dataset **Sample Superstore** (9.99
 * **Base de datos:** SQLite
 * **Cliente SQL:** DBeaver
 * **Archivo de consultas:** [`analisis_superstore.sql`](./analisis_superstore.sql)
+* **Python (Google Colab):** Pandas, Matplotlib y Seaborn — limpieza de datos (17 registros duplicados eliminados) y visualización en [`analisis_superstore_python.ipynb`](./analisis_superstore_python.ipynb).
+
 
 ## KPIs Generales
 | Métrica | Valor |
